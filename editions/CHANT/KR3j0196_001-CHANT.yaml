@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0196/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 始學篇天地立有天皇十三頭號曰天靈治萬八千歲以木德王徐堅初學記卷九地皇十一頭治萬八千歲初學記卷九人皇九頭兄弟各三分人各三百歲依山川土地之勢財度九州各居其一方因是而區別同上上古皆穴處有聖人教之巢居號大巢氏今南方人巢居北方人穴居古之遺俗也太平御覽卷七十八初學記卷九龍淵善相篇句佚據注補有龍淵者桓靈時善相人也於聽音聲尤妙二千石相者龍淵下床贊之令長起侍贊之自六百石以下皆坐而言之先相張濟當以財得三公濟常依淵以觀視有相者輒往求之會解瀆侯往相至門問當至貴何憂貧乎侯去淵謂濟曰可厚事之濟遂往盡為償債別數百萬修居業桓帝崩無嗣解瀆侯入為天子而濟遂至司空太平御覽卷三百八十八引項氏始學篇注漢侍中蟬刻蟬像常侍但為璫而不蟬未詳何代所改也南齊書輿服志引項氏說
+  hash: sha256:e3fa63ac563b48561f4c21d206565bf7cad82b63aea3a22ea8bd1fb2863fa69e
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3j0196_CHANT_001-1a.1-h}
+metadata:
+  title: 始學篇一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0196.xml
+hash: sha256:48b07cfbb8880bc774ff661ca685dbb5a0d2d84f706c4503bc9f8795a8b9c1e8
