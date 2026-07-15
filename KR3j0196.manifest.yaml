@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3j0196/v1
 canonical_location: https://kanripo.org/bkk/KR3j0196/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 始學篇一卷
   identifiers:
@@ -17,14 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - seq: 1
-    filename: KR3j0196_001.yaml
-    hash: sha256:48b07cfbb8880bc774ff661ca685dbb5a0d2d84f706c4503bc9f8795a8b9c1e8
+  - {seq: 1, filename: KR3j0196_001.yaml, hash: 'sha256:56757770fb99ee993eef0bcf33a53878aeba40ad1f162bfa868a281a8c3cf35a'}
   markers:
-  - seq: 1
-    role: markers
-    filename: assets/KR3j0196_001.markers.yaml
-    hash: sha256:8d9c9cce340e90bd23e0e3cb1380083d1ab44d8e4b28f895d558d871ab98251e
+  - {seq: 1, role: markers, filename: assets/KR3j0196_001.markers.yaml, hash: 'sha256:43e743ba0cbd3d12232d09341bb3c0c851ab0ae86d612dac47a4dd7cac8852b1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,4 +31,7 @@ table_of_contents:
   label: 始學篇
   type: section
   level: 1
-hash: sha256:2c7c781dc5f030ebc79ac97a2dae11e5ed8d88ff71aed3a80a132b97f2f1f5d5
+hash: sha256:02d0bda3ac6eb1331c8e5b358185935951690f6e4ce9ba3788a898cc5a7e7552
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
